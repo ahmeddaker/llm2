@@ -1,0 +1,3443 @@
+[
+  {
+    "id": "NO_15_9-19_A",
+    "name": "NO 15/9-19 A",
+    "location": {
+      "lat": 58.980000000000004,
+      "lng": 2.7800000000000002
+    },
+    "status": "normal",
+    "alerts": [],
+    "metadata": {
+      "operator": "Equinor",
+      "rigName": "Rig-A",
+      "spudDate": "1979-12-31T00:00:00+01:00",
+      "currentDepth": 4033.1,
+      "plannedDepth": 4839.719999999999,
+      "wellType": "Oil",
+      "formation": "Volve Formation"
+    },
+    "telemetry": [
+      {
+        "timestamp": "1997-10-31T00:00:00+01:00",
+        "rop": 22.5,
+        "wob": 16.9,
+        "torque": 21.8,
+        "rpm": 102,
+        "flowRate": 1833,
+        "standpipe": 200,
+        "hookload": 169.0,
+        "depth": 3763.1
+      },
+      {
+        "timestamp": "1997-11-01T00:00:00+01:00",
+        "rop": 17.5,
+        "wob": 20.6,
+        "torque": 33.4,
+        "rpm": 71,
+        "flowRate": 2002,
+        "standpipe": 181,
+        "hookload": 206.0,
+        "depth": 3801.8
+      },
+      {
+        "timestamp": "1997-11-02T00:00:00+01:00",
+        "rop": 17.4,
+        "wob": 16.5,
+        "torque": 24.3,
+        "rpm": 111,
+        "flowRate": 2138,
+        "standpipe": 198,
+        "hookload": 165.0,
+        "depth": 3839.9
+      },
+      {
+        "timestamp": "1997-11-03T00:00:00+01:00",
+        "rop": 18.8,
+        "wob": 17.0,
+        "torque": 32.6,
+        "rpm": 90,
+        "flowRate": 2006,
+        "standpipe": 184,
+        "hookload": 170.0,
+        "depth": 3856.7
+      },
+      {
+        "timestamp": "1997-11-04T00:00:00+01:00",
+        "rop": 21.4,
+        "wob": 12.2,
+        "torque": 33.3,
+        "rpm": 111,
+        "flowRate": 2027,
+        "standpipe": 220,
+        "hookload": 122.0,
+        "depth": 3897.5
+      },
+      {
+        "timestamp": "1997-11-05T00:00:00+01:00",
+        "rop": 20.0,
+        "wob": 22.9,
+        "torque": 34.2,
+        "rpm": 63,
+        "flowRate": 2016,
+        "standpipe": 192,
+        "hookload": 229.0,
+        "depth": 3926.1
+      },
+      {
+        "timestamp": "1997-11-06T00:00:00+01:00",
+        "rop": 8.1,
+        "wob": 14.1,
+        "torque": 33.3,
+        "rpm": 92,
+        "flowRate": 1896,
+        "standpipe": 200,
+        "hookload": 141.0,
+        "depth": 3929.4
+      },
+      {
+        "timestamp": "1997-11-07T00:00:00+01:00",
+        "rop": 17.3,
+        "wob": 12.0,
+        "torque": 25.2,
+        "rpm": 74,
+        "flowRate": 1860,
+        "standpipe": 188,
+        "hookload": 120.0,
+        "depth": 3959.0
+      },
+      {
+        "timestamp": "1997-11-08T00:00:00+01:00",
+        "rop": 5.1,
+        "wob": 12.9,
+        "torque": 27.3,
+        "rpm": 84,
+        "flowRate": 2117,
+        "standpipe": 195,
+        "hookload": 129.0,
+        "depth": 4009.7
+      },
+      {
+        "timestamp": "1997-11-09T00:00:00+01:00",
+        "rop": 22.4,
+        "wob": 15.6,
+        "torque": 17.0,
+        "rpm": 111,
+        "flowRate": 1889,
+        "standpipe": 220,
+        "hookload": 156.0,
+        "depth": 4033.1
+      }
+    ],
+    "llmAnalysis": {
+      "riskScore": 0.2,
+      "summary": "Well NO 15/9-19 A drilling progressing normally",
+      "recommendations": [
+        "Continue current drilling parameters",
+        "Monitor gas levels"
+      ],
+      "predictions": [
+        "Expect normal drilling conditions"
+      ]
+    }
+  },
+  {
+    "id": "NO_15_9-19_B",
+    "name": "NO 15/9-19 B",
+    "location": {
+      "lat": 58.830000000000005,
+      "lng": 2.63
+    },
+    "status": "normal",
+    "alerts": [],
+    "metadata": {
+      "operator": "Equinor",
+      "rigName": "Rig-B",
+      "spudDate": "1997-11-09T00:00:00+01:00",
+      "currentDepth": 4012.9,
+      "plannedDepth": 4815.48,
+      "wellType": "Oil",
+      "formation": "Volve Formation"
+    },
+    "telemetry": [
+      {
+        "timestamp": "1998-01-26T00:00:00+01:00",
+        "rop": 17.6,
+        "wob": 17.3,
+        "torque": 26.9,
+        "rpm": 119,
+        "flowRate": 1872,
+        "standpipe": 212,
+        "hookload": 173.0,
+        "depth": 3709.4
+      },
+      {
+        "timestamp": "1998-01-27T00:00:00+01:00",
+        "rop": 12.4,
+        "wob": 26.4,
+        "torque": 31.3,
+        "rpm": 110,
+        "flowRate": 2108,
+        "standpipe": 202,
+        "hookload": 264.0,
+        "depth": 3746.9
+      },
+      {
+        "timestamp": "1998-01-28T00:00:00+01:00",
+        "rop": 6.3,
+        "wob": 21.9,
+        "torque": 22.9,
+        "rpm": 86,
+        "flowRate": 1964,
+        "standpipe": 192,
+        "hookload": 219.0,
+        "depth": 3781.1
+      },
+      {
+        "timestamp": "1998-01-29T00:00:00+01:00",
+        "rop": 15.4,
+        "wob": 18.4,
+        "torque": 20.5,
+        "rpm": 62,
+        "flowRate": 1962,
+        "standpipe": 196,
+        "hookload": 184.0,
+        "depth": 3821.5
+      },
+      {
+        "timestamp": "1998-01-30T00:00:00+01:00",
+        "rop": 19.9,
+        "wob": 27.4,
+        "torque": 28.0,
+        "rpm": 119,
+        "flowRate": 1877,
+        "standpipe": 182,
+        "hookload": 274.0,
+        "depth": 3863.2
+      },
+      {
+        "timestamp": "1998-01-31T00:00:00+01:00",
+        "rop": 21.3,
+        "wob": 29.7,
+        "torque": 31.6,
+        "rpm": 96,
+        "flowRate": 2111,
+        "standpipe": 204,
+        "hookload": 297.0,
+        "depth": 3876.0
+      },
+      {
+        "timestamp": "1998-02-01T00:00:00+01:00",
+        "rop": 21.3,
+        "wob": 23.8,
+        "torque": 22.9,
+        "rpm": 62,
+        "flowRate": 2111,
+        "standpipe": 216,
+        "hookload": 238.0,
+        "depth": 3925.4
+      },
+      {
+        "timestamp": "1998-02-02T00:00:00+01:00",
+        "rop": 23.6,
+        "wob": 16.3,
+        "torque": 28.6,
+        "rpm": 73,
+        "flowRate": 2195,
+        "standpipe": 214,
+        "hookload": 163.0,
+        "depth": 3948.5
+      },
+      {
+        "timestamp": "1998-02-03T00:00:00+01:00",
+        "rop": 22.2,
+        "wob": 28.6,
+        "torque": 30.7,
+        "rpm": 69,
+        "flowRate": 1833,
+        "standpipe": 190,
+        "hookload": 286.0,
+        "depth": 3989.9
+      },
+      {
+        "timestamp": "1998-02-04T00:00:00+01:00",
+        "rop": 20.2,
+        "wob": 17.2,
+        "torque": 22.6,
+        "rpm": 112,
+        "flowRate": 1857,
+        "standpipe": 218,
+        "hookload": 172.0,
+        "depth": 4012.9
+      }
+    ],
+    "llmAnalysis": {
+      "riskScore": 0.2,
+      "summary": "Well NO 15/9-19 B drilling progressing normally",
+      "recommendations": [
+        "Continue current drilling parameters",
+        "Monitor gas levels"
+      ],
+      "predictions": [
+        "Expect normal drilling conditions"
+      ]
+    }
+  },
+  {
+    "id": "NO_15_9-19_S",
+    "name": "NO 15/9-19 S",
+    "location": {
+      "lat": 58.57,
+      "lng": 3.37
+    },
+    "status": "normal",
+    "alerts": [],
+    "metadata": {
+      "operator": "Equinor",
+      "rigName": "Rig-S",
+      "spudDate": "1992-09-08T00:00:00+02:00",
+      "currentDepth": 4026.6,
+      "plannedDepth": 4831.92,
+      "wellType": "Oil",
+      "formation": "Volve Formation"
+    },
+    "telemetry": [
+      {
+        "timestamp": "1997-07-16T00:00:00+02:00",
+        "rop": 24.9,
+        "wob": 13.3,
+        "torque": 26.3,
+        "rpm": 117,
+        "flowRate": 1895,
+        "standpipe": 202,
+        "hookload": 133.0,
+        "depth": 3895.2
+      },
+      {
+        "timestamp": "1997-07-17T00:00:00+02:00",
+        "rop": 12.1,
+        "wob": 29.2,
+        "torque": 25.3,
+        "rpm": 95,
+        "flowRate": 2039,
+        "standpipe": 203,
+        "hookload": 292.0,
+        "depth": 3911.3
+      },
+      {
+        "timestamp": "1997-07-18T00:00:00+02:00",
+        "rop": 14.5,
+        "wob": 25.2,
+        "torque": 19.5,
+        "rpm": 86,
+        "flowRate": 1965,
+        "standpipe": 192,
+        "hookload": 252.0,
+        "depth": 3915.5
+      },
+      {
+        "timestamp": "1997-07-19T00:00:00+02:00",
+        "rop": 18.5,
+        "wob": 18.1,
+        "torque": 21.8,
+        "rpm": 80,
+        "flowRate": 2154,
+        "standpipe": 183,
+        "hookload": 181.0,
+        "depth": 3912.6
+      },
+      {
+        "timestamp": "1997-07-20T00:00:00+02:00",
+        "rop": 20.2,
+        "wob": 19.4,
+        "torque": 15.8,
+        "rpm": 68,
+        "flowRate": 2153,
+        "standpipe": 185,
+        "hookload": 194.0,
+        "depth": 3956.2
+      },
+      {
+        "timestamp": "1997-07-21T00:00:00+02:00",
+        "rop": 13.9,
+        "wob": 21.0,
+        "torque": 19.9,
+        "rpm": 71,
+        "flowRate": 2011,
+        "standpipe": 219,
+        "hookload": 210.0,
+        "depth": 3977.9
+      },
+      {
+        "timestamp": "1997-07-22T00:00:00+02:00",
+        "rop": 9.7,
+        "wob": 29.5,
+        "torque": 28.1,
+        "rpm": 98,
+        "flowRate": 1888,
+        "standpipe": 182,
+        "hookload": 295.0,
+        "depth": 3990.5
+      },
+      {
+        "timestamp": "1997-07-23T00:00:00+02:00",
+        "rop": 20.5,
+        "wob": 24.1,
+        "torque": 27.9,
+        "rpm": 64,
+        "flowRate": 1935,
+        "standpipe": 219,
+        "hookload": 241.0,
+        "depth": 3997.7
+      },
+      {
+        "timestamp": "1997-07-24T00:00:00+02:00",
+        "rop": 16.0,
+        "wob": 24.8,
+        "torque": 26.3,
+        "rpm": 115,
+        "flowRate": 2160,
+        "standpipe": 207,
+        "hookload": 248.0,
+        "depth": 3998.9
+      },
+      {
+        "timestamp": "1997-07-25T00:00:00+02:00",
+        "rop": 19.1,
+        "wob": 26.8,
+        "torque": 25.2,
+        "rpm": 74,
+        "flowRate": 1973,
+        "standpipe": 205,
+        "hookload": 268.0,
+        "depth": 4026.6
+      }
+    ],
+    "llmAnalysis": {
+      "riskScore": 0.2,
+      "summary": "Well NO 15/9-19 S drilling progressing normally",
+      "recommendations": [
+        "Continue current drilling parameters",
+        "Monitor gas levels"
+      ],
+      "predictions": [
+        "Expect normal drilling conditions"
+      ]
+    }
+  },
+  {
+    "id": "NO_15_9-F-10",
+    "name": "NO 15/9-F-10",
+    "location": {
+      "lat": 58.78,
+      "lng": 2.58
+    },
+    "status": "normal",
+    "alerts": [],
+    "metadata": {
+      "operator": "Equinor",
+      "rigName": "Rig-15/9-F-10",
+      "spudDate": "2009-04-06T00:00:00+02:00",
+      "currentDepth": 4011.6,
+      "plannedDepth": 4813.92,
+      "wellType": "Oil",
+      "formation": "Volve Formation"
+    },
+    "telemetry": [
+      {
+        "timestamp": "2009-06-06T00:00:00+02:00",
+        "rop": 16.8,
+        "wob": 13.8,
+        "torque": 27.1,
+        "rpm": 99,
+        "flowRate": 2064,
+        "standpipe": 199,
+        "hookload": 138.0,
+        "depth": 3649.7
+      },
+      {
+        "timestamp": "2009-06-07T00:00:00+02:00",
+        "rop": 11.7,
+        "wob": 13.6,
+        "torque": 17.1,
+        "rpm": 90,
+        "flowRate": 1921,
+        "standpipe": 211,
+        "hookload": 136.0,
+        "depth": 3699.0
+      },
+      {
+        "timestamp": "2009-06-08T00:00:00+02:00",
+        "rop": 11.3,
+        "wob": 19.9,
+        "torque": 28.8,
+        "rpm": 62,
+        "flowRate": 2076,
+        "standpipe": 181,
+        "hookload": 199.0,
+        "depth": 3721.9
+      },
+      {
+        "timestamp": "2009-06-09T00:00:00+02:00",
+        "rop": 6.9,
+        "wob": 24.1,
+        "torque": 21.4,
+        "rpm": 98,
+        "flowRate": 2012,
+        "standpipe": 188,
+        "hookload": 241.0,
+        "depth": 3763.2
+      },
+      {
+        "timestamp": "2009-06-10T00:00:00+02:00",
+        "rop": 18.8,
+        "wob": 24.3,
+        "torque": 24.2,
+        "rpm": 110,
+        "flowRate": 1877,
+        "standpipe": 207,
+        "hookload": 243.0,
+        "depth": 3797.6
+      },
+      {
+        "timestamp": "2009-06-11T00:00:00+02:00",
+        "rop": 23.8,
+        "wob": 15.6,
+        "torque": 15.2,
+        "rpm": 73,
+        "flowRate": 1946,
+        "standpipe": 194,
+        "hookload": 156.0,
+        "depth": 3840.4
+      },
+      {
+        "timestamp": "2009-06-12T00:00:00+02:00",
+        "rop": 15.9,
+        "wob": 28.6,
+        "torque": 33.5,
+        "rpm": 83,
+        "flowRate": 1970,
+        "standpipe": 201,
+        "hookload": 286.0,
+        "depth": 3912.4
+      },
+      {
+        "timestamp": "2009-06-13T00:00:00+02:00",
+        "rop": 22.8,
+        "wob": 21.3,
+        "torque": 18.2,
+        "rpm": 95,
+        "flowRate": 2029,
+        "standpipe": 186,
+        "hookload": 213.0,
+        "depth": 3927.1
+      },
+      {
+        "timestamp": "2009-06-14T00:00:00+02:00",
+        "rop": 18.7,
+        "wob": 29.9,
+        "torque": 23.4,
+        "rpm": 104,
+        "flowRate": 2190,
+        "standpipe": 216,
+        "hookload": 299.0,
+        "depth": 3972.6
+      },
+      {
+        "timestamp": "2009-06-15T00:00:00+02:00",
+        "rop": 23.0,
+        "wob": 15.9,
+        "torque": 18.4,
+        "rpm": 114,
+        "flowRate": 2137,
+        "standpipe": 202,
+        "hookload": 159.0,
+        "depth": 4011.6
+      }
+    ],
+    "llmAnalysis": {
+      "riskScore": 0.2,
+      "summary": "Well NO 15/9-F-10 drilling progressing normally",
+      "recommendations": [
+        "Continue current drilling parameters",
+        "Monitor gas levels"
+      ],
+      "predictions": [
+        "Expect normal drilling conditions"
+      ]
+    }
+  },
+  {
+    "id": "NO_15_9-F-11",
+    "name": "NO 15/9-F-11",
+    "location": {
+      "lat": 59.13,
+      "lng": 2.93
+    },
+    "status": "normal",
+    "alerts": [],
+    "metadata": {
+      "operator": "Equinor",
+      "rigName": "Rig-15/9-F-11",
+      "spudDate": "2013-03-07T00:00:00+01:00",
+      "currentDepth": 4016.9,
+      "plannedDepth": 4820.28,
+      "wellType": "Oil",
+      "formation": "Volve Formation"
+    },
+    "telemetry": [
+      {
+        "timestamp": "2013-05-05T00:00:00+02:00",
+        "rop": 10.8,
+        "wob": 24.3,
+        "torque": 33.4,
+        "rpm": 114,
+        "flowRate": 2064,
+        "standpipe": 202,
+        "hookload": 243.0,
+        "depth": 3657.7
+      },
+      {
+        "timestamp": "2013-05-06T00:00:00+02:00",
+        "rop": 9.5,
+        "wob": 26.8,
+        "torque": 28.2,
+        "rpm": 119,
+        "flowRate": 1915,
+        "standpipe": 214,
+        "hookload": 268.0,
+        "depth": 3681.6
+      },
+      {
+        "timestamp": "2013-05-07T00:00:00+02:00",
+        "rop": 24.2,
+        "wob": 26.0,
+        "torque": 20.7,
+        "rpm": 83,
+        "flowRate": 2067,
+        "standpipe": 207,
+        "hookload": 260.0,
+        "depth": 3705.8
+      },
+      {
+        "timestamp": "2013-05-08T00:00:00+02:00",
+        "rop": 8.1,
+        "wob": 16.4,
+        "torque": 32.3,
+        "rpm": 78,
+        "flowRate": 1950,
+        "standpipe": 202,
+        "hookload": 164.0,
+        "depth": 3765.2
+      },
+      {
+        "timestamp": "2013-05-09T00:00:00+02:00",
+        "rop": 5.8,
+        "wob": 27.4,
+        "torque": 28.0,
+        "rpm": 100,
+        "flowRate": 2191,
+        "standpipe": 219,
+        "hookload": 274.0,
+        "depth": 3825.4
+      },
+      {
+        "timestamp": "2013-05-10T00:00:00+02:00",
+        "rop": 15.1,
+        "wob": 21.4,
+        "torque": 30.3,
+        "rpm": 77,
+        "flowRate": 1896,
+        "standpipe": 185,
+        "hookload": 214.0,
+        "depth": 3839.7
+      },
+      {
+        "timestamp": "2013-05-11T00:00:00+02:00",
+        "rop": 19.2,
+        "wob": 15.3,
+        "torque": 18.4,
+        "rpm": 76,
+        "flowRate": 2039,
+        "standpipe": 201,
+        "hookload": 153.0,
+        "depth": 3896.3
+      },
+      {
+        "timestamp": "2013-05-12T00:00:00+02:00",
+        "rop": 16.3,
+        "wob": 13.6,
+        "torque": 28.5,
+        "rpm": 65,
+        "flowRate": 1926,
+        "standpipe": 191,
+        "hookload": 136.0,
+        "depth": 3950.0
+      },
+      {
+        "timestamp": "2013-05-13T00:00:00+02:00",
+        "rop": 7.0,
+        "wob": 24.6,
+        "torque": 19.8,
+        "rpm": 107,
+        "flowRate": 2070,
+        "standpipe": 216,
+        "hookload": 246.0,
+        "depth": 3968.5
+      },
+      {
+        "timestamp": "2013-05-14T00:00:00+02:00",
+        "rop": 7.3,
+        "wob": 11.8,
+        "torque": 30.4,
+        "rpm": 90,
+        "flowRate": 1833,
+        "standpipe": 211,
+        "hookload": 118.0,
+        "depth": 4016.9
+      }
+    ],
+    "llmAnalysis": {
+      "riskScore": 0.2,
+      "summary": "Well NO 15/9-F-11 drilling progressing normally",
+      "recommendations": [
+        "Continue current drilling parameters",
+        "Monitor gas levels"
+      ],
+      "predictions": [
+        "Expect normal drilling conditions"
+      ]
+    }
+  },
+  {
+    "id": "NO_15_9-F-11_A",
+    "name": "NO 15/9-F-11 A",
+    "location": {
+      "lat": 58.53,
+      "lng": 3.33
+    },
+    "status": "normal",
+    "alerts": [],
+    "metadata": {
+      "operator": "Equinor",
+      "rigName": "Rig-A",
+      "spudDate": "2013-05-14T00:00:00+02:00",
+      "currentDepth": 4039.4,
+      "plannedDepth": 4847.28,
+      "wellType": "Oil",
+      "formation": "Volve Formation"
+    },
+    "telemetry": [
+      {
+        "timestamp": "2013-05-19T00:00:00+02:00",
+        "rop": 15.5,
+        "wob": 20.5,
+        "torque": 21.6,
+        "rpm": 79,
+        "flowRate": 2085,
+        "standpipe": 203,
+        "hookload": 205.0,
+        "depth": 1965.3
+      },
+      {
+        "timestamp": "2013-05-20T00:00:00+02:00",
+        "rop": 16.3,
+        "wob": 23.3,
+        "torque": 23.0,
+        "rpm": 89,
+        "flowRate": 2074,
+        "standpipe": 209,
+        "hookload": 233.0,
+        "depth": 2170.6
+      },
+      {
+        "timestamp": "2013-05-21T00:00:00+02:00",
+        "rop": 15.3,
+        "wob": 29.3,
+        "torque": 34.0,
+        "rpm": 109,
+        "flowRate": 1994,
+        "standpipe": 199,
+        "hookload": 293.0,
+        "depth": 2431.1
+      },
+      {
+        "timestamp": "2013-05-22T00:00:00+02:00",
+        "rop": 14.3,
+        "wob": 27.1,
+        "torque": 20.6,
+        "rpm": 94,
+        "flowRate": 2197,
+        "standpipe": 189,
+        "hookload": 271.0,
+        "depth": 2659.0
+      },
+      {
+        "timestamp": "2013-05-23T00:00:00+02:00",
+        "rop": 6.3,
+        "wob": 21.7,
+        "torque": 27.3,
+        "rpm": 110,
+        "flowRate": 1858,
+        "standpipe": 218,
+        "hookload": 217.0,
+        "depth": 2892.6
+      },
+      {
+        "timestamp": "2013-05-24T00:00:00+02:00",
+        "rop": 13.4,
+        "wob": 24.2,
+        "torque": 33.3,
+        "rpm": 82,
+        "flowRate": 2175,
+        "standpipe": 210,
+        "hookload": 242.0,
+        "depth": 3095.2
+      },
+      {
+        "timestamp": "2013-05-25T00:00:00+02:00",
+        "rop": 11.0,
+        "wob": 12.5,
+        "torque": 21.1,
+        "rpm": 108,
+        "flowRate": 1821,
+        "standpipe": 219,
+        "hookload": 125.0,
+        "depth": 3338.4
+      },
+      {
+        "timestamp": "2013-05-26T00:00:00+02:00",
+        "rop": 23.2,
+        "wob": 25.6,
+        "torque": 15.3,
+        "rpm": 89,
+        "flowRate": 2032,
+        "standpipe": 185,
+        "hookload": 256.0,
+        "depth": 3549.1
+      },
+      {
+        "timestamp": "2013-05-27T00:00:00+02:00",
+        "rop": 13.2,
+        "wob": 29.8,
+        "torque": 19.3,
+        "rpm": 94,
+        "flowRate": 1816,
+        "standpipe": 180,
+        "hookload": 298.0,
+        "depth": 3781.2
+      },
+      {
+        "timestamp": "2013-05-28T00:00:00+02:00",
+        "rop": 8.1,
+        "wob": 19.9,
+        "torque": 33.6,
+        "rpm": 111,
+        "flowRate": 2006,
+        "standpipe": 203,
+        "hookload": 199.0,
+        "depth": 4039.4
+      }
+    ],
+    "llmAnalysis": {
+      "riskScore": 0.2,
+      "summary": "Well NO 15/9-F-11 A drilling progressing normally",
+      "recommendations": [
+        "Continue current drilling parameters",
+        "Monitor gas levels"
+      ],
+      "predictions": [
+        "Expect normal drilling conditions"
+      ]
+    }
+  },
+  {
+    "id": "NO_15_9-F-11_B",
+    "name": "NO 15/9-F-11 B",
+    "location": {
+      "lat": 58.550000000000004,
+      "lng": 2.35
+    },
+    "status": "critical",
+    "alerts": [
+      {
+        "id": "alert_0",
+        "type": "LOST_CIRCULATION",
+        "severity": "critical",
+        "message": "Mud losses detected at 4000m MD",
+        "timestamp": "2025-08-22T15:12:44.191944",
+        "depth": 0,
+        "status": "active",
+        "details": "LCM treatment applied, monitor returns",
+        "mitigation": "LCM treatment applied, monitor returns"
+      },
+      {
+        "id": "alert_1",
+        "type": "GAS_KICK",
+        "severity": "critical",
+        "message": "Gas influx detected, pit gain 3m\u00b3",
+        "timestamp": "2025-08-22T15:12:44.191988",
+        "depth": 0,
+        "status": "active",
+        "details": "Well secured, circulate bottoms up",
+        "mitigation": "Well secured, circulate bottoms up"
+      },
+      {
+        "id": "alert_2",
+        "type": "EQUIPMENT_FAILURE",
+        "severity": "major",
+        "message": "Equipment malfunction: Top drive",
+        "timestamp": "2025-08-22T15:12:44.191993",
+        "depth": 0,
+        "status": "active",
+        "details": "Maintenance crew mobilized",
+        "mitigation": "Maintenance crew mobilized"
+      }
+    ],
+    "metadata": {
+      "operator": "Equinor",
+      "rigName": "Rig-B",
+      "spudDate": "2013-05-28T00:00:00+02:00",
+      "currentDepth": 4032.7,
+      "plannedDepth": 4839.24,
+      "wellType": "Oil",
+      "formation": "Volve Formation"
+    },
+    "telemetry": [
+      {
+        "timestamp": "2016-09-21T00:00:00+02:00",
+        "rop": 13.6,
+        "wob": 22.7,
+        "torque": 17.6,
+        "rpm": 113,
+        "flowRate": 1971,
+        "standpipe": 192,
+        "hookload": 227.0,
+        "depth": 3717.6
+      },
+      {
+        "timestamp": "2016-09-22T00:00:00+02:00",
+        "rop": 18.6,
+        "wob": 19.8,
+        "torque": 34.2,
+        "rpm": 64,
+        "flowRate": 1970,
+        "standpipe": 184,
+        "hookload": 198.0,
+        "depth": 3755.8
+      },
+      {
+        "timestamp": "2016-09-23T00:00:00+02:00",
+        "rop": 11.7,
+        "wob": 27.6,
+        "torque": 22.0,
+        "rpm": 76,
+        "flowRate": 2154,
+        "standpipe": 184,
+        "hookload": 276.0,
+        "depth": 3790.5
+      },
+      {
+        "timestamp": "2016-09-24T00:00:00+02:00",
+        "rop": 13.7,
+        "wob": 15.8,
+        "torque": 32.5,
+        "rpm": 85,
+        "flowRate": 2135,
+        "standpipe": 191,
+        "hookload": 158.0,
+        "depth": 3822.7
+      },
+      {
+        "timestamp": "2016-09-25T00:00:00+02:00",
+        "rop": 13.9,
+        "wob": 15.3,
+        "torque": 21.1,
+        "rpm": 91,
+        "flowRate": 1930,
+        "standpipe": 195,
+        "hookload": 153.0,
+        "depth": 3858.5
+      },
+      {
+        "timestamp": "2016-09-26T00:00:00+02:00",
+        "rop": 23.1,
+        "wob": 20.4,
+        "torque": 23.8,
+        "rpm": 67,
+        "flowRate": 2085,
+        "standpipe": 199,
+        "hookload": 204.0,
+        "depth": 3893.9
+      },
+      {
+        "timestamp": "2016-09-27T00:00:00+02:00",
+        "rop": 13.1,
+        "wob": 19.4,
+        "torque": 30.1,
+        "rpm": 73,
+        "flowRate": 1999,
+        "standpipe": 184,
+        "hookload": 194.0,
+        "depth": 3933.7
+      },
+      {
+        "timestamp": "2016-09-28T00:00:00+02:00",
+        "rop": 24.1,
+        "wob": 25.4,
+        "torque": 30.3,
+        "rpm": 117,
+        "flowRate": 1942,
+        "standpipe": 202,
+        "hookload": 254.0,
+        "depth": 3975.2
+      },
+      {
+        "timestamp": "2016-10-20T00:00:00+02:00",
+        "rop": 11.2,
+        "wob": 22.7,
+        "torque": 21.3,
+        "rpm": 111,
+        "flowRate": 1836,
+        "standpipe": 190,
+        "hookload": 227.0,
+        "depth": 4001.1
+      },
+      {
+        "timestamp": "2016-10-21T00:00:00+02:00",
+        "rop": 11.3,
+        "wob": 18.3,
+        "torque": 31.4,
+        "rpm": 84,
+        "flowRate": 2037,
+        "standpipe": 189,
+        "hookload": 183.0,
+        "depth": 4032.7
+      }
+    ],
+    "llmAnalysis": {
+      "riskScore": 1.0,
+      "summary": "Well NO 15/9-F-11 B drilling progressing normally",
+      "recommendations": [
+        "Continue current drilling parameters",
+        "Monitor gas levels"
+      ],
+      "predictions": [
+        "Expect normal drilling conditions"
+      ]
+    }
+  },
+  {
+    "id": "NO_15_9-F-12",
+    "name": "NO 15/9-F-12",
+    "location": {
+      "lat": 59.010000000000005,
+      "lng": 2.81
+    },
+    "status": "critical",
+    "alerts": [
+      {
+        "id": "alert_0",
+        "type": "EQUIPMENT_FAILURE",
+        "severity": "minor",
+        "message": "Equipment malfunction: Top drive",
+        "timestamp": "2025-08-22T15:12:44.192047",
+        "depth": 0,
+        "status": "active",
+        "details": "Maintenance crew mobilized",
+        "mitigation": "Maintenance crew mobilized"
+      },
+      {
+        "id": "alert_1",
+        "type": "LOST_CIRCULATION",
+        "severity": "critical",
+        "message": "Mud losses detected at 4000m MD",
+        "timestamp": "2025-08-22T15:12:44.192051",
+        "depth": 0,
+        "status": "active",
+        "details": "LCM treatment applied, monitor returns",
+        "mitigation": "LCM treatment applied, monitor returns"
+      },
+      {
+        "id": "alert_2",
+        "type": "STUCK_PIPE",
+        "severity": "major",
+        "message": "Pipe stuck at 4000m MD",
+        "timestamp": "2025-08-22T15:12:44.192055",
+        "depth": 0,
+        "status": "active",
+        "details": "Work pipe, apply jarring operations",
+        "mitigation": "Work pipe, apply jarring operations"
+      }
+    ],
+    "metadata": {
+      "operator": "Equinor",
+      "rigName": "Rig-15/9-F-12",
+      "spudDate": "2007-06-13T00:00:00+02:00",
+      "currentDepth": 4042.1,
+      "plannedDepth": 4850.5199999999995,
+      "wellType": "Oil",
+      "formation": "Volve Formation"
+    },
+    "telemetry": [
+      {
+        "timestamp": "2016-08-21T00:00:00+02:00",
+        "rop": 10.9,
+        "wob": 18.6,
+        "torque": 26.0,
+        "rpm": 115,
+        "flowRate": 1867,
+        "standpipe": 209,
+        "hookload": 186.0,
+        "depth": 3883.4
+      },
+      {
+        "timestamp": "2016-08-22T00:00:00+02:00",
+        "rop": 14.4,
+        "wob": 11.1,
+        "torque": 33.4,
+        "rpm": 66,
+        "flowRate": 2074,
+        "standpipe": 218,
+        "hookload": 111.0,
+        "depth": 3867.8
+      },
+      {
+        "timestamp": "2016-08-23T00:00:00+02:00",
+        "rop": 12.6,
+        "wob": 21.8,
+        "torque": 22.1,
+        "rpm": 62,
+        "flowRate": 1979,
+        "standpipe": 207,
+        "hookload": 218.0,
+        "depth": 3896.7
+      },
+      {
+        "timestamp": "2016-08-24T00:00:00+02:00",
+        "rop": 20.7,
+        "wob": 22.1,
+        "torque": 24.8,
+        "rpm": 103,
+        "flowRate": 1972,
+        "standpipe": 219,
+        "hookload": 221.0,
+        "depth": 3915.9
+      },
+      {
+        "timestamp": "2016-08-25T00:00:00+02:00",
+        "rop": 12.7,
+        "wob": 22.3,
+        "torque": 29.0,
+        "rpm": 110,
+        "flowRate": 1846,
+        "standpipe": 196,
+        "hookload": 223.0,
+        "depth": 3955.5
+      },
+      {
+        "timestamp": "2016-08-26T00:00:00+02:00",
+        "rop": 19.6,
+        "wob": 14.1,
+        "torque": 32.7,
+        "rpm": 81,
+        "flowRate": 1854,
+        "standpipe": 213,
+        "hookload": 141.0,
+        "depth": 3975.8
+      },
+      {
+        "timestamp": "2016-08-27T00:00:00+02:00",
+        "rop": 17.0,
+        "wob": 12.9,
+        "torque": 28.1,
+        "rpm": 91,
+        "flowRate": 1868,
+        "standpipe": 219,
+        "hookload": 129.0,
+        "depth": 3980.0
+      },
+      {
+        "timestamp": "2016-08-28T00:00:00+02:00",
+        "rop": 14.5,
+        "wob": 14.3,
+        "torque": 29.2,
+        "rpm": 64,
+        "flowRate": 1882,
+        "standpipe": 199,
+        "hookload": 143.0,
+        "depth": 4010.0
+      },
+      {
+        "timestamp": "2016-10-19T00:00:00+02:00",
+        "rop": 5.3,
+        "wob": 11.4,
+        "torque": 20.5,
+        "rpm": 63,
+        "flowRate": 1871,
+        "standpipe": 184,
+        "hookload": 114.0,
+        "depth": 4017.0
+      },
+      {
+        "timestamp": "2016-10-20T00:00:00+02:00",
+        "rop": 10.5,
+        "wob": 26.3,
+        "torque": 19.7,
+        "rpm": 78,
+        "flowRate": 1892,
+        "standpipe": 206,
+        "hookload": 263.0,
+        "depth": 4042.1
+      }
+    ],
+    "llmAnalysis": {
+      "riskScore": 1.0,
+      "summary": "Well NO 15/9-F-12 drilling progressing normally",
+      "recommendations": [
+        "Continue current drilling parameters",
+        "Monitor gas levels"
+      ],
+      "predictions": [
+        "Expect normal drilling conditions"
+      ]
+    }
+  },
+  {
+    "id": "NO_15_9-F-14",
+    "name": "NO 15/9-F-14",
+    "location": {
+      "lat": 58.580000000000005,
+      "lng": 3.38
+    },
+    "status": "normal",
+    "alerts": [
+      {
+        "id": "alert_0",
+        "type": "EQUIPMENT_FAILURE",
+        "severity": "minor",
+        "message": "Equipment malfunction: BOP",
+        "timestamp": "2025-08-22T15:12:44.192249",
+        "depth": 0,
+        "status": "active",
+        "details": "Maintenance crew mobilized",
+        "mitigation": "Maintenance crew mobilized"
+      }
+    ],
+    "metadata": {
+      "operator": "Equinor",
+      "rigName": "Rig-15/9-F-14",
+      "spudDate": "2007-11-05T00:00:00+01:00",
+      "currentDepth": 4032.3,
+      "plannedDepth": 4838.76,
+      "wellType": "Oil",
+      "formation": "Volve Formation"
+    },
+    "telemetry": [
+      {
+        "timestamp": "2016-08-12T00:00:00+02:00",
+        "rop": 7.3,
+        "wob": 27.9,
+        "torque": 19.8,
+        "rpm": 74,
+        "flowRate": 2075,
+        "standpipe": 189,
+        "hookload": 279.0,
+        "depth": 3825.9
+      },
+      {
+        "timestamp": "2016-08-13T00:00:00+02:00",
+        "rop": 8.4,
+        "wob": 27.1,
+        "torque": 17.9,
+        "rpm": 75,
+        "flowRate": 2113,
+        "standpipe": 207,
+        "hookload": 271.0,
+        "depth": 3839.2
+      },
+      {
+        "timestamp": "2016-08-14T00:00:00+02:00",
+        "rop": 23.2,
+        "wob": 19.5,
+        "torque": 18.1,
+        "rpm": 75,
+        "flowRate": 2154,
+        "standpipe": 215,
+        "hookload": 195.0,
+        "depth": 3864.0
+      },
+      {
+        "timestamp": "2016-09-11T00:00:00+02:00",
+        "rop": 20.0,
+        "wob": 10.6,
+        "torque": 30.2,
+        "rpm": 65,
+        "flowRate": 1998,
+        "standpipe": 197,
+        "hookload": 106.0,
+        "depth": 3892.1
+      },
+      {
+        "timestamp": "2016-09-12T00:00:00+02:00",
+        "rop": 17.9,
+        "wob": 10.6,
+        "torque": 33.1,
+        "rpm": 93,
+        "flowRate": 1993,
+        "standpipe": 203,
+        "hookload": 106.0,
+        "depth": 3903.2
+      },
+      {
+        "timestamp": "2016-09-13T00:00:00+02:00",
+        "rop": 6.0,
+        "wob": 27.8,
+        "torque": 20.9,
+        "rpm": 106,
+        "flowRate": 2070,
+        "standpipe": 181,
+        "hookload": 278.0,
+        "depth": 3930.6
+      },
+      {
+        "timestamp": "2016-09-14T00:00:00+02:00",
+        "rop": 23.2,
+        "wob": 22.8,
+        "torque": 23.8,
+        "rpm": 86,
+        "flowRate": 1831,
+        "standpipe": 200,
+        "hookload": 228.0,
+        "depth": 3976.2
+      },
+      {
+        "timestamp": "2016-09-15T00:00:00+02:00",
+        "rop": 9.0,
+        "wob": 14.5,
+        "torque": 30.2,
+        "rpm": 75,
+        "flowRate": 2181,
+        "standpipe": 206,
+        "hookload": 145.0,
+        "depth": 3979.0
+      },
+      {
+        "timestamp": "2016-10-18T00:00:00+02:00",
+        "rop": 18.0,
+        "wob": 15.9,
+        "torque": 25.4,
+        "rpm": 96,
+        "flowRate": 1990,
+        "standpipe": 180,
+        "hookload": 159.0,
+        "depth": 3990.2
+      },
+      {
+        "timestamp": "2016-10-19T00:00:00+02:00",
+        "rop": 24.7,
+        "wob": 12.9,
+        "torque": 28.8,
+        "rpm": 68,
+        "flowRate": 2081,
+        "standpipe": 186,
+        "hookload": 129.0,
+        "depth": 4032.3
+      }
+    ],
+    "llmAnalysis": {
+      "riskScore": 0.3,
+      "summary": "Well NO 15/9-F-14 drilling progressing normally",
+      "recommendations": [
+        "Continue current drilling parameters",
+        "Monitor gas levels"
+      ],
+      "predictions": [
+        "Expect normal drilling conditions"
+      ]
+    }
+  },
+  {
+    "id": "NO_15_9-F-15",
+    "name": "NO 15/9-F-15",
+    "location": {
+      "lat": 58.57,
+      "lng": 3.37
+    },
+    "status": "critical",
+    "alerts": [
+      {
+        "id": "alert_0",
+        "type": "GAS_KICK",
+        "severity": "critical",
+        "message": "Gas influx detected, pit gain 2m\u00b3",
+        "timestamp": "2025-08-22T15:12:44.192327",
+        "depth": 0,
+        "status": "active",
+        "details": "Well secured, circulate bottoms up",
+        "mitigation": "Well secured, circulate bottoms up"
+      }
+    ],
+    "metadata": {
+      "operator": "Equinor",
+      "rigName": "Rig-15/9-F-15",
+      "spudDate": "2007-11-18T00:00:00+01:00",
+      "currentDepth": 4017.0,
+      "plannedDepth": 4820.4,
+      "wellType": "Oil",
+      "formation": "Volve Formation"
+    },
+    "telemetry": [
+      {
+        "timestamp": "2008-12-03T00:00:00+01:00",
+        "rop": 24.3,
+        "wob": 18.8,
+        "torque": 20.2,
+        "rpm": 82,
+        "flowRate": 1905,
+        "standpipe": 190,
+        "hookload": 188.0,
+        "depth": 3619.9
+      },
+      {
+        "timestamp": "2008-12-04T00:00:00+01:00",
+        "rop": 13.6,
+        "wob": 14.0,
+        "torque": 22.0,
+        "rpm": 70,
+        "flowRate": 1915,
+        "standpipe": 189,
+        "hookload": 140.0,
+        "depth": 3661.9
+      },
+      {
+        "timestamp": "2008-12-05T00:00:00+01:00",
+        "rop": 24.4,
+        "wob": 23.0,
+        "torque": 32.7,
+        "rpm": 95,
+        "flowRate": 2183,
+        "standpipe": 182,
+        "hookload": 230.0,
+        "depth": 3714.1
+      },
+      {
+        "timestamp": "2008-12-06T00:00:00+01:00",
+        "rop": 7.8,
+        "wob": 25.5,
+        "torque": 28.3,
+        "rpm": 93,
+        "flowRate": 2197,
+        "standpipe": 189,
+        "hookload": 255.0,
+        "depth": 3748.8
+      },
+      {
+        "timestamp": "2008-12-07T00:00:00+01:00",
+        "rop": 19.7,
+        "wob": 24.6,
+        "torque": 30.9,
+        "rpm": 78,
+        "flowRate": 2070,
+        "standpipe": 199,
+        "hookload": 246.0,
+        "depth": 3794.5
+      },
+      {
+        "timestamp": "2008-12-08T00:00:00+01:00",
+        "rop": 14.5,
+        "wob": 23.8,
+        "torque": 19.5,
+        "rpm": 104,
+        "flowRate": 2050,
+        "standpipe": 182,
+        "hookload": 238.0,
+        "depth": 3857.1
+      },
+      {
+        "timestamp": "2008-12-09T00:00:00+01:00",
+        "rop": 16.3,
+        "wob": 18.7,
+        "torque": 29.9,
+        "rpm": 107,
+        "flowRate": 1848,
+        "standpipe": 211,
+        "hookload": 187.0,
+        "depth": 3884.3
+      },
+      {
+        "timestamp": "2008-12-10T00:00:00+01:00",
+        "rop": 5.7,
+        "wob": 17.9,
+        "torque": 27.2,
+        "rpm": 119,
+        "flowRate": 2029,
+        "standpipe": 194,
+        "hookload": 179.0,
+        "depth": 3954.6
+      },
+      {
+        "timestamp": "2008-12-11T00:00:00+01:00",
+        "rop": 5.9,
+        "wob": 17.1,
+        "torque": 27.3,
+        "rpm": 71,
+        "flowRate": 1847,
+        "standpipe": 202,
+        "hookload": 171.0,
+        "depth": 3988.9
+      },
+      {
+        "timestamp": "2018-01-24T00:00:00+01:00",
+        "rop": 7.1,
+        "wob": 11.6,
+        "torque": 26.7,
+        "rpm": 79,
+        "flowRate": 2118,
+        "standpipe": 216,
+        "hookload": 116.0,
+        "depth": 4017.0
+      }
+    ],
+    "llmAnalysis": {
+      "riskScore": 1.0,
+      "summary": "Well NO 15/9-F-15 drilling progressing normally",
+      "recommendations": [
+        "Continue current drilling parameters",
+        "Monitor gas levels"
+      ],
+      "predictions": [
+        "Expect normal drilling conditions"
+      ]
+    }
+  },
+  {
+    "id": "NO_15_9-F-15_A",
+    "name": "NO 15/9-F-15 A",
+    "location": {
+      "lat": 59.03,
+      "lng": 3.83
+    },
+    "status": "normal",
+    "alerts": [],
+    "metadata": {
+      "operator": "Equinor",
+      "rigName": "Rig-A",
+      "spudDate": "2008-12-11T00:00:00+01:00",
+      "currentDepth": 4013.2,
+      "plannedDepth": 4815.839999999999,
+      "wellType": "Oil",
+      "formation": "Volve Formation"
+    },
+    "telemetry": [
+      {
+        "timestamp": "2009-01-04T00:00:00+01:00",
+        "rop": 15.4,
+        "wob": 24.0,
+        "torque": 25.0,
+        "rpm": 96,
+        "flowRate": 2178,
+        "standpipe": 216,
+        "hookload": 240.0,
+        "depth": 3206.8
+      },
+      {
+        "timestamp": "2009-01-05T00:00:00+01:00",
+        "rop": 13.9,
+        "wob": 17.4,
+        "torque": 21.2,
+        "rpm": 116,
+        "flowRate": 2115,
+        "standpipe": 202,
+        "hookload": 174.0,
+        "depth": 3318.6
+      },
+      {
+        "timestamp": "2009-01-06T00:00:00+01:00",
+        "rop": 23.3,
+        "wob": 18.4,
+        "torque": 25.7,
+        "rpm": 92,
+        "flowRate": 1951,
+        "standpipe": 181,
+        "hookload": 184.0,
+        "depth": 3374.7
+      },
+      {
+        "timestamp": "2009-01-07T00:00:00+01:00",
+        "rop": 23.4,
+        "wob": 13.3,
+        "torque": 29.6,
+        "rpm": 62,
+        "flowRate": 2196,
+        "standpipe": 199,
+        "hookload": 133.0,
+        "depth": 3471.8
+      },
+      {
+        "timestamp": "2009-01-08T00:00:00+01:00",
+        "rop": 6.6,
+        "wob": 20.7,
+        "torque": 27.3,
+        "rpm": 61,
+        "flowRate": 1800,
+        "standpipe": 191,
+        "hookload": 207.0,
+        "depth": 3563.3
+      },
+      {
+        "timestamp": "2009-01-09T00:00:00+01:00",
+        "rop": 20.4,
+        "wob": 18.0,
+        "torque": 20.2,
+        "rpm": 69,
+        "flowRate": 1849,
+        "standpipe": 210,
+        "hookload": 180.0,
+        "depth": 3650.1
+      },
+      {
+        "timestamp": "2009-01-10T00:00:00+01:00",
+        "rop": 23.4,
+        "wob": 18.1,
+        "torque": 18.1,
+        "rpm": 115,
+        "flowRate": 2142,
+        "standpipe": 195,
+        "hookload": 181.0,
+        "depth": 3742.8
+      },
+      {
+        "timestamp": "2009-01-11T00:00:00+01:00",
+        "rop": 15.6,
+        "wob": 18.2,
+        "torque": 21.6,
+        "rpm": 105,
+        "flowRate": 2053,
+        "standpipe": 188,
+        "hookload": 182.0,
+        "depth": 3864.3
+      },
+      {
+        "timestamp": "2009-01-12T00:00:00+01:00",
+        "rop": 21.5,
+        "wob": 21.6,
+        "torque": 33.9,
+        "rpm": 120,
+        "flowRate": 1891,
+        "standpipe": 201,
+        "hookload": 216.0,
+        "depth": 3945.5
+      },
+      {
+        "timestamp": "2009-01-13T00:00:00+01:00",
+        "rop": 14.6,
+        "wob": 29.8,
+        "torque": 34.8,
+        "rpm": 107,
+        "flowRate": 1936,
+        "standpipe": 201,
+        "hookload": 298.0,
+        "depth": 4013.2
+      }
+    ],
+    "llmAnalysis": {
+      "riskScore": 0.2,
+      "summary": "Well NO 15/9-F-15 A drilling progressing normally",
+      "recommendations": [
+        "Continue current drilling parameters",
+        "Monitor gas levels"
+      ],
+      "predictions": [
+        "Expect normal drilling conditions"
+      ]
+    }
+  },
+  {
+    "id": "NO_15_9-F-15_B",
+    "name": "NO 15/9-F-15 B",
+    "location": {
+      "lat": 58.28,
+      "lng": 2.08
+    },
+    "status": "normal",
+    "alerts": [],
+    "metadata": {
+      "operator": "Equinor",
+      "rigName": "Rig-B",
+      "spudDate": "2009-01-13T00:00:00+01:00",
+      "currentDepth": 4020.5,
+      "plannedDepth": 4824.599999999999,
+      "wellType": "Oil",
+      "formation": "Volve Formation"
+    },
+    "telemetry": [
+      {
+        "timestamp": "2009-01-13T00:00:00+01:00",
+        "rop": 18.4,
+        "wob": 17.9,
+        "torque": 31.2,
+        "rpm": 95,
+        "flowRate": 1911,
+        "standpipe": 188,
+        "hookload": 179.0,
+        "depth": 1047.3
+      },
+      {
+        "timestamp": "2009-01-14T00:00:00+01:00",
+        "rop": 13.0,
+        "wob": 16.0,
+        "torque": 17.8,
+        "rpm": 98,
+        "flowRate": 2171,
+        "standpipe": 215,
+        "hookload": 160.0,
+        "depth": 1633.0
+      },
+      {
+        "timestamp": "2009-01-15T00:00:00+01:00",
+        "rop": 19.9,
+        "wob": 12.8,
+        "torque": 34.0,
+        "rpm": 77,
+        "flowRate": 1956,
+        "standpipe": 190,
+        "hookload": 128.0,
+        "depth": 2215.0
+      },
+      {
+        "timestamp": "2009-01-16T00:00:00+01:00",
+        "rop": 13.7,
+        "wob": 21.2,
+        "torque": 24.5,
+        "rpm": 110,
+        "flowRate": 2010,
+        "standpipe": 216,
+        "hookload": 212.0,
+        "depth": 2845.4
+      },
+      {
+        "timestamp": "2009-01-17T00:00:00+01:00",
+        "rop": 22.7,
+        "wob": 19.5,
+        "torque": 17.1,
+        "rpm": 107,
+        "flowRate": 1978,
+        "standpipe": 218,
+        "hookload": 195.0,
+        "depth": 3436.2
+      },
+      {
+        "timestamp": "2009-01-18T00:00:00+01:00",
+        "rop": 22.2,
+        "wob": 24.8,
+        "torque": 25.4,
+        "rpm": 88,
+        "flowRate": 2155,
+        "standpipe": 203,
+        "hookload": 248.0,
+        "depth": 4020.5
+      }
+    ],
+    "llmAnalysis": {
+      "riskScore": 0.2,
+      "summary": "Well NO 15/9-F-15 B drilling progressing normally",
+      "recommendations": [
+        "Continue current drilling parameters",
+        "Monitor gas levels"
+      ],
+      "predictions": [
+        "Expect normal drilling conditions"
+      ]
+    }
+  },
+  {
+    "id": "NO_15_9-F-15_C",
+    "name": "NO 15/9-F-15 C",
+    "location": {
+      "lat": 59.010000000000005,
+      "lng": 2.81
+    },
+    "status": "critical",
+    "alerts": [
+      {
+        "id": "alert_0",
+        "type": "GAS_KICK",
+        "severity": "critical",
+        "message": "Gas influx detected, pit gain 5m\u00b3",
+        "timestamp": "2025-08-22T15:12:44.192498",
+        "depth": 0,
+        "status": "active",
+        "details": "Well secured, circulate bottoms up",
+        "mitigation": "Well secured, circulate bottoms up"
+      },
+      {
+        "id": "alert_1",
+        "type": "EQUIPMENT_FAILURE",
+        "severity": "minor",
+        "message": "Equipment malfunction: BOP",
+        "timestamp": "2025-08-22T15:12:44.192512",
+        "depth": 0,
+        "status": "active",
+        "details": "Maintenance crew mobilized",
+        "mitigation": "Maintenance crew mobilized"
+      }
+    ],
+    "metadata": {
+      "operator": "Equinor",
+      "rigName": "Rig-C",
+      "spudDate": "2009-01-18T00:00:00+01:00",
+      "currentDepth": 4039.6,
+      "plannedDepth": 4847.5199999999995,
+      "wellType": "Oil",
+      "formation": "Volve Formation"
+    },
+    "telemetry": [
+      {
+        "timestamp": "2013-11-01T00:00:00+01:00",
+        "rop": 19.7,
+        "wob": 18.9,
+        "torque": 31.2,
+        "rpm": 111,
+        "flowRate": 1849,
+        "standpipe": 196,
+        "hookload": 189.0,
+        "depth": 3705.7
+      },
+      {
+        "timestamp": "2013-11-02T00:00:00+01:00",
+        "rop": 21.5,
+        "wob": 26.3,
+        "torque": 17.6,
+        "rpm": 62,
+        "flowRate": 2119,
+        "standpipe": 184,
+        "hookload": 263.0,
+        "depth": 3734.1
+      },
+      {
+        "timestamp": "2013-11-03T00:00:00+01:00",
+        "rop": 24.8,
+        "wob": 11.9,
+        "torque": 26.6,
+        "rpm": 112,
+        "flowRate": 1972,
+        "standpipe": 185,
+        "hookload": 119.0,
+        "depth": 3771.9
+      },
+      {
+        "timestamp": "2013-11-04T00:00:00+01:00",
+        "rop": 7.8,
+        "wob": 15.5,
+        "torque": 23.3,
+        "rpm": 109,
+        "flowRate": 1829,
+        "standpipe": 187,
+        "hookload": 155.0,
+        "depth": 3824.8
+      },
+      {
+        "timestamp": "2013-11-05T00:00:00+01:00",
+        "rop": 13.3,
+        "wob": 29.2,
+        "torque": 27.3,
+        "rpm": 112,
+        "flowRate": 2171,
+        "standpipe": 203,
+        "hookload": 292.0,
+        "depth": 3831.5
+      },
+      {
+        "timestamp": "2013-11-06T00:00:00+01:00",
+        "rop": 21.7,
+        "wob": 26.0,
+        "torque": 17.1,
+        "rpm": 106,
+        "flowRate": 2157,
+        "standpipe": 203,
+        "hookload": 260.0,
+        "depth": 3878.8
+      },
+      {
+        "timestamp": "2013-11-07T00:00:00+01:00",
+        "rop": 19.2,
+        "wob": 26.1,
+        "torque": 34.3,
+        "rpm": 81,
+        "flowRate": 2091,
+        "standpipe": 218,
+        "hookload": 261.0,
+        "depth": 3933.0
+      },
+      {
+        "timestamp": "2013-11-08T00:00:00+01:00",
+        "rop": 13.1,
+        "wob": 16.9,
+        "torque": 21.6,
+        "rpm": 71,
+        "flowRate": 1991,
+        "standpipe": 185,
+        "hookload": 169.0,
+        "depth": 3943.6
+      },
+      {
+        "timestamp": "2013-11-09T00:00:00+01:00",
+        "rop": 9.6,
+        "wob": 21.2,
+        "torque": 19.4,
+        "rpm": 120,
+        "flowRate": 2152,
+        "standpipe": 195,
+        "hookload": 212.0,
+        "depth": 3974.4
+      },
+      {
+        "timestamp": "2013-11-10T00:00:00+01:00",
+        "rop": 8.4,
+        "wob": 25.6,
+        "torque": 31.0,
+        "rpm": 81,
+        "flowRate": 2084,
+        "standpipe": 181,
+        "hookload": 256.0,
+        "depth": 4039.6
+      }
+    ],
+    "llmAnalysis": {
+      "riskScore": 1.0,
+      "summary": "Well NO 15/9-F-15 C drilling progressing normally",
+      "recommendations": [
+        "Continue current drilling parameters",
+        "Monitor gas levels"
+      ],
+      "predictions": [
+        "Expect normal drilling conditions"
+      ]
+    }
+  },
+  {
+    "id": "NO_15_9-F-15_D",
+    "name": "NO 15/9-F-15 D",
+    "location": {
+      "lat": 58.45,
+      "lng": 3.25
+    },
+    "status": "normal",
+    "alerts": [],
+    "metadata": {
+      "operator": "Equinor",
+      "rigName": "Rig-D",
+      "spudDate": "2013-11-10T00:00:00+01:00",
+      "currentDepth": 4020.9,
+      "plannedDepth": 4825.08,
+      "wellType": "Oil",
+      "formation": "Volve Formation"
+    },
+    "telemetry": [
+      {
+        "timestamp": "2016-07-23T00:00:00+02:00",
+        "rop": 6.0,
+        "wob": 24.6,
+        "torque": 25.0,
+        "rpm": 78,
+        "flowRate": 2101,
+        "standpipe": 204,
+        "hookload": 246.0,
+        "depth": 3740.1
+      },
+      {
+        "timestamp": "2016-07-24T00:00:00+02:00",
+        "rop": 22.5,
+        "wob": 12.1,
+        "torque": 21.6,
+        "rpm": 95,
+        "flowRate": 1804,
+        "standpipe": 198,
+        "hookload": 121.0,
+        "depth": 3786.5
+      },
+      {
+        "timestamp": "2016-07-25T00:00:00+02:00",
+        "rop": 17.5,
+        "wob": 16.0,
+        "torque": 19.1,
+        "rpm": 116,
+        "flowRate": 1933,
+        "standpipe": 186,
+        "hookload": 160.0,
+        "depth": 3829.5
+      },
+      {
+        "timestamp": "2016-07-26T00:00:00+02:00",
+        "rop": 15.3,
+        "wob": 24.0,
+        "torque": 25.5,
+        "rpm": 103,
+        "flowRate": 1972,
+        "standpipe": 182,
+        "hookload": 240.0,
+        "depth": 3826.9
+      },
+      {
+        "timestamp": "2016-07-27T00:00:00+02:00",
+        "rop": 23.9,
+        "wob": 15.5,
+        "torque": 29.9,
+        "rpm": 81,
+        "flowRate": 1976,
+        "standpipe": 212,
+        "hookload": 155.0,
+        "depth": 3877.9
+      },
+      {
+        "timestamp": "2016-07-28T00:00:00+02:00",
+        "rop": 10.0,
+        "wob": 19.8,
+        "torque": 25.5,
+        "rpm": 70,
+        "flowRate": 2029,
+        "standpipe": 185,
+        "hookload": 198.0,
+        "depth": 3901.4
+      },
+      {
+        "timestamp": "2016-09-15T00:00:00+02:00",
+        "rop": 7.1,
+        "wob": 10.6,
+        "torque": 28.2,
+        "rpm": 95,
+        "flowRate": 2195,
+        "standpipe": 181,
+        "hookload": 106.0,
+        "depth": 3919.4
+      },
+      {
+        "timestamp": "2016-09-16T00:00:00+02:00",
+        "rop": 24.8,
+        "wob": 11.1,
+        "torque": 34.0,
+        "rpm": 71,
+        "flowRate": 1908,
+        "standpipe": 194,
+        "hookload": 111.0,
+        "depth": 3988.3
+      },
+      {
+        "timestamp": "2016-10-17T00:00:00+02:00",
+        "rop": 23.3,
+        "wob": 15.6,
+        "torque": 33.1,
+        "rpm": 64,
+        "flowRate": 1964,
+        "standpipe": 184,
+        "hookload": 156.0,
+        "depth": 4003.7
+      },
+      {
+        "timestamp": "2016-10-18T00:00:00+02:00",
+        "rop": 6.5,
+        "wob": 26.0,
+        "torque": 18.8,
+        "rpm": 111,
+        "flowRate": 2122,
+        "standpipe": 195,
+        "hookload": 260.0,
+        "depth": 4020.9
+      }
+    ],
+    "llmAnalysis": {
+      "riskScore": 0.2,
+      "summary": "Well NO 15/9-F-15 D drilling progressing normally",
+      "recommendations": [
+        "Continue current drilling parameters",
+        "Monitor gas levels"
+      ],
+      "predictions": [
+        "Expect normal drilling conditions"
+      ]
+    }
+  },
+  {
+    "id": "NO_15_9-F-1",
+    "name": "NO 15/9-F-1",
+    "location": {
+      "lat": 59.0,
+      "lng": 2.8
+    },
+    "status": "critical",
+    "alerts": [
+      {
+        "id": "alert_0",
+        "type": "STUCK_PIPE",
+        "severity": "critical",
+        "message": "Pipe stuck at 4000m MD",
+        "timestamp": "2025-08-22T15:12:44.192632",
+        "depth": 0,
+        "status": "active",
+        "details": "Work pipe, apply jarring operations",
+        "mitigation": "Work pipe, apply jarring operations"
+      },
+      {
+        "id": "alert_1",
+        "type": "LOST_CIRCULATION",
+        "severity": "critical",
+        "message": "Mud losses detected at 4000m MD",
+        "timestamp": "2025-08-22T15:12:44.192641",
+        "depth": 0,
+        "status": "active",
+        "details": "LCM treatment applied, monitor returns",
+        "mitigation": "LCM treatment applied, monitor returns"
+      }
+    ],
+    "metadata": {
+      "operator": "Equinor",
+      "rigName": "Rig-15/9-F-1",
+      "spudDate": "2007-12-01T00:00:00+01:00",
+      "currentDepth": 4024.0,
+      "plannedDepth": 4828.8,
+      "wellType": "Oil",
+      "formation": "Volve Formation"
+    },
+    "telemetry": [
+      {
+        "timestamp": "2013-08-14T00:00:00+02:00",
+        "rop": 13.0,
+        "wob": 13.2,
+        "torque": 16.7,
+        "rpm": 106,
+        "flowRate": 2099,
+        "standpipe": 216,
+        "hookload": 132.0,
+        "depth": 3311.5
+      },
+      {
+        "timestamp": "2013-08-15T00:00:00+02:00",
+        "rop": 15.0,
+        "wob": 28.6,
+        "torque": 19.5,
+        "rpm": 81,
+        "flowRate": 2060,
+        "standpipe": 218,
+        "hookload": 286.0,
+        "depth": 3388.3
+      },
+      {
+        "timestamp": "2013-08-16T00:00:00+02:00",
+        "rop": 12.4,
+        "wob": 23.7,
+        "torque": 21.8,
+        "rpm": 100,
+        "flowRate": 1988,
+        "standpipe": 210,
+        "hookload": 237.0,
+        "depth": 3447.1
+      },
+      {
+        "timestamp": "2013-08-17T00:00:00+02:00",
+        "rop": 13.4,
+        "wob": 18.7,
+        "torque": 16.8,
+        "rpm": 92,
+        "flowRate": 2112,
+        "standpipe": 183,
+        "hookload": 187.0,
+        "depth": 3527.7
+      },
+      {
+        "timestamp": "2013-08-18T00:00:00+02:00",
+        "rop": 20.9,
+        "wob": 10.7,
+        "torque": 24.8,
+        "rpm": 106,
+        "flowRate": 1838,
+        "standpipe": 184,
+        "hookload": 107.0,
+        "depth": 3629.6
+      },
+      {
+        "timestamp": "2013-08-19T00:00:00+02:00",
+        "rop": 8.2,
+        "wob": 15.3,
+        "torque": 18.7,
+        "rpm": 118,
+        "flowRate": 1820,
+        "standpipe": 187,
+        "hookload": 153.0,
+        "depth": 3722.1
+      },
+      {
+        "timestamp": "2013-08-20T00:00:00+02:00",
+        "rop": 6.6,
+        "wob": 12.3,
+        "torque": 30.3,
+        "rpm": 68,
+        "flowRate": 2124,
+        "standpipe": 185,
+        "hookload": 123.0,
+        "depth": 3767.0
+      },
+      {
+        "timestamp": "2013-08-21T00:00:00+02:00",
+        "rop": 22.7,
+        "wob": 20.1,
+        "torque": 28.9,
+        "rpm": 85,
+        "flowRate": 2102,
+        "standpipe": 189,
+        "hookload": 201.0,
+        "depth": 3849.4
+      },
+      {
+        "timestamp": "2013-08-22T00:00:00+02:00",
+        "rop": 17.2,
+        "wob": 29.5,
+        "torque": 31.4,
+        "rpm": 96,
+        "flowRate": 1906,
+        "standpipe": 181,
+        "hookload": 295.0,
+        "depth": 3950.3
+      },
+      {
+        "timestamp": "2013-08-23T00:00:00+02:00",
+        "rop": 21.8,
+        "wob": 10.2,
+        "torque": 34.1,
+        "rpm": 93,
+        "flowRate": 1872,
+        "standpipe": 219,
+        "hookload": 102.0,
+        "depth": 4024.0
+      }
+    ],
+    "llmAnalysis": {
+      "riskScore": 1.0,
+      "summary": "Well NO 15/9-F-1 drilling progressing normally",
+      "recommendations": [
+        "Continue current drilling parameters",
+        "Monitor gas levels"
+      ],
+      "predictions": [
+        "Expect normal drilling conditions"
+      ]
+    }
+  },
+  {
+    "id": "NO_15_9-F-1_A",
+    "name": "NO 15/9-F-1 A",
+    "location": {
+      "lat": 59.13,
+      "lng": 3.9299999999999997
+    },
+    "status": "normal",
+    "alerts": [],
+    "metadata": {
+      "operator": "Equinor",
+      "rigName": "Rig-A",
+      "spudDate": "2013-08-23T00:00:00+02:00",
+      "currentDepth": 4025.4,
+      "plannedDepth": 4830.48,
+      "wellType": "Oil",
+      "formation": "Volve Formation"
+    },
+    "telemetry": [
+      {
+        "timestamp": "2013-08-23T00:00:00+02:00",
+        "rop": 21.1,
+        "wob": 18.2,
+        "torque": 27.7,
+        "rpm": 103,
+        "flowRate": 2020,
+        "standpipe": 187,
+        "hookload": 182.0,
+        "depth": 1048.8
+      },
+      {
+        "timestamp": "2013-08-24T00:00:00+02:00",
+        "rop": 18.4,
+        "wob": 17.5,
+        "torque": 32.1,
+        "rpm": 60,
+        "flowRate": 2190,
+        "standpipe": 185,
+        "hookload": 175.0,
+        "depth": 1545.3
+      },
+      {
+        "timestamp": "2013-08-25T00:00:00+02:00",
+        "rop": 23.1,
+        "wob": 29.1,
+        "torque": 23.8,
+        "rpm": 65,
+        "flowRate": 2015,
+        "standpipe": 211,
+        "hookload": 291.0,
+        "depth": 2043.0
+      },
+      {
+        "timestamp": "2013-08-26T00:00:00+02:00",
+        "rop": 16.5,
+        "wob": 26.5,
+        "torque": 18.3,
+        "rpm": 82,
+        "flowRate": 2024,
+        "standpipe": 182,
+        "hookload": 265.0,
+        "depth": 2512.6
+      },
+      {
+        "timestamp": "2013-08-27T00:00:00+02:00",
+        "rop": 21.4,
+        "wob": 22.4,
+        "torque": 33.7,
+        "rpm": 110,
+        "flowRate": 1854,
+        "standpipe": 197,
+        "hookload": 224.0,
+        "depth": 3039.0
+      },
+      {
+        "timestamp": "2013-08-28T00:00:00+02:00",
+        "rop": 17.2,
+        "wob": 12.1,
+        "torque": 28.1,
+        "rpm": 87,
+        "flowRate": 1817,
+        "standpipe": 195,
+        "hookload": 121.0,
+        "depth": 3524.6
+      },
+      {
+        "timestamp": "2013-08-29T00:00:00+02:00",
+        "rop": 20.8,
+        "wob": 17.1,
+        "torque": 15.7,
+        "rpm": 70,
+        "flowRate": 1982,
+        "standpipe": 193,
+        "hookload": 171.0,
+        "depth": 4025.4
+      }
+    ],
+    "llmAnalysis": {
+      "riskScore": 0.2,
+      "summary": "Well NO 15/9-F-1 A drilling progressing normally",
+      "recommendations": [
+        "Continue current drilling parameters",
+        "Monitor gas levels"
+      ],
+      "predictions": [
+        "Expect normal drilling conditions"
+      ]
+    }
+  },
+  {
+    "id": "NO_15_9-F-1_B",
+    "name": "NO 15/9-F-1 B",
+    "location": {
+      "lat": 58.550000000000004,
+      "lng": 3.35
+    },
+    "status": "warning",
+    "alerts": [
+      {
+        "id": "alert_0",
+        "type": "EQUIPMENT_FAILURE",
+        "severity": "major",
+        "message": "Equipment malfunction: Mud pump",
+        "timestamp": "2025-08-22T15:12:44.192766",
+        "depth": 0,
+        "status": "active",
+        "details": "Maintenance crew mobilized",
+        "mitigation": "Maintenance crew mobilized"
+      },
+      {
+        "id": "alert_1",
+        "type": "GAS_KICK",
+        "severity": "major",
+        "message": "Gas influx detected, pit gain 4m\u00b3",
+        "timestamp": "2025-08-22T15:12:44.192781",
+        "depth": 0,
+        "status": "active",
+        "details": "Well secured, circulate bottoms up",
+        "mitigation": "Well secured, circulate bottoms up"
+      },
+      {
+        "id": "alert_2",
+        "type": "LOST_CIRCULATION",
+        "severity": "minor",
+        "message": "Mud losses detected at 4000m MD",
+        "timestamp": "2025-08-22T15:12:44.192792",
+        "depth": 0,
+        "status": "active",
+        "details": "LCM treatment applied, monitor returns",
+        "mitigation": "LCM treatment applied, monitor returns"
+      }
+    ],
+    "metadata": {
+      "operator": "Equinor",
+      "rigName": "Rig-B",
+      "spudDate": "2013-08-29T00:00:00+02:00",
+      "currentDepth": 4032.8,
+      "plannedDepth": 4839.36,
+      "wellType": "Oil",
+      "formation": "Volve Formation"
+    },
+    "telemetry": [
+      {
+        "timestamp": "2014-02-12T00:00:00+01:00",
+        "rop": 15.1,
+        "wob": 11.6,
+        "torque": 18.9,
+        "rpm": 62,
+        "flowRate": 1989,
+        "standpipe": 185,
+        "hookload": 116.0,
+        "depth": 3672.1
+      },
+      {
+        "timestamp": "2014-02-13T00:00:00+01:00",
+        "rop": 18.2,
+        "wob": 23.7,
+        "torque": 18.0,
+        "rpm": 111,
+        "flowRate": 2084,
+        "standpipe": 198,
+        "hookload": 237.0,
+        "depth": 3708.3
+      },
+      {
+        "timestamp": "2014-02-14T00:00:00+01:00",
+        "rop": 10.8,
+        "wob": 26.7,
+        "torque": 18.3,
+        "rpm": 120,
+        "flowRate": 1858,
+        "standpipe": 183,
+        "hookload": 267.0,
+        "depth": 3745.5
+      },
+      {
+        "timestamp": "2014-02-15T00:00:00+01:00",
+        "rop": 6.3,
+        "wob": 29.7,
+        "torque": 15.6,
+        "rpm": 109,
+        "flowRate": 1801,
+        "standpipe": 182,
+        "hookload": 297.0,
+        "depth": 3764.6
+      },
+      {
+        "timestamp": "2014-02-16T00:00:00+01:00",
+        "rop": 19.4,
+        "wob": 13.6,
+        "torque": 15.0,
+        "rpm": 119,
+        "flowRate": 2061,
+        "standpipe": 203,
+        "hookload": 136.0,
+        "depth": 3832.8
+      },
+      {
+        "timestamp": "2014-02-17T00:00:00+01:00",
+        "rop": 17.8,
+        "wob": 19.1,
+        "torque": 33.9,
+        "rpm": 107,
+        "flowRate": 2133,
+        "standpipe": 206,
+        "hookload": 191.0,
+        "depth": 3844.6
+      },
+      {
+        "timestamp": "2014-02-18T00:00:00+01:00",
+        "rop": 11.2,
+        "wob": 19.5,
+        "torque": 34.6,
+        "rpm": 70,
+        "flowRate": 2054,
+        "standpipe": 210,
+        "hookload": 195.0,
+        "depth": 3902.1
+      },
+      {
+        "timestamp": "2014-02-19T00:00:00+01:00",
+        "rop": 24.0,
+        "wob": 27.6,
+        "torque": 31.0,
+        "rpm": 85,
+        "flowRate": 1994,
+        "standpipe": 199,
+        "hookload": 276.0,
+        "depth": 3953.0
+      },
+      {
+        "timestamp": "2014-02-20T00:00:00+01:00",
+        "rop": 23.7,
+        "wob": 13.4,
+        "torque": 31.1,
+        "rpm": 69,
+        "flowRate": 1973,
+        "standpipe": 187,
+        "hookload": 134.0,
+        "depth": 3975.5
+      },
+      {
+        "timestamp": "2014-02-21T00:00:00+01:00",
+        "rop": 24.9,
+        "wob": 12.5,
+        "torque": 20.4,
+        "rpm": 76,
+        "flowRate": 1947,
+        "standpipe": 191,
+        "hookload": 125.0,
+        "depth": 4032.8
+      }
+    ],
+    "llmAnalysis": {
+      "riskScore": 0.6,
+      "summary": "Well NO 15/9-F-1 B drilling progressing normally",
+      "recommendations": [
+        "Continue current drilling parameters",
+        "Monitor gas levels"
+      ],
+      "predictions": [
+        "Expect normal drilling conditions"
+      ]
+    }
+  },
+  {
+    "id": "NO_15_9-F-1_C",
+    "name": "NO 15/9-F-1 C",
+    "location": {
+      "lat": 58.940000000000005,
+      "lng": 3.74
+    },
+    "status": "critical",
+    "alerts": [
+      {
+        "id": "alert_0",
+        "type": "LOST_CIRCULATION",
+        "severity": "critical",
+        "message": "Mud losses detected at 4000m MD",
+        "timestamp": "2025-08-22T15:12:44.192827",
+        "depth": 0,
+        "status": "active",
+        "details": "LCM treatment applied, monitor returns",
+        "mitigation": "LCM treatment applied, monitor returns"
+      }
+    ],
+    "metadata": {
+      "operator": "Equinor",
+      "rigName": "Rig-C",
+      "spudDate": "2014-02-21T00:00:00+01:00",
+      "currentDepth": 4014.4,
+      "plannedDepth": 4817.28,
+      "wellType": "Oil",
+      "formation": "Volve Formation"
+    },
+    "telemetry": [
+      {
+        "timestamp": "2016-07-03T00:00:00+02:00",
+        "rop": 8.5,
+        "wob": 27.7,
+        "torque": 32.9,
+        "rpm": 93,
+        "flowRate": 2070,
+        "standpipe": 218,
+        "hookload": 277.0,
+        "depth": 3736.6
+      },
+      {
+        "timestamp": "2016-07-04T00:00:00+02:00",
+        "rop": 7.9,
+        "wob": 21.6,
+        "torque": 19.1,
+        "rpm": 73,
+        "flowRate": 1929,
+        "standpipe": 214,
+        "hookload": 216.0,
+        "depth": 3800.8
+      },
+      {
+        "timestamp": "2016-07-05T00:00:00+02:00",
+        "rop": 16.0,
+        "wob": 27.6,
+        "torque": 20.7,
+        "rpm": 64,
+        "flowRate": 1834,
+        "standpipe": 190,
+        "hookload": 276.0,
+        "depth": 3817.7
+      },
+      {
+        "timestamp": "2016-07-06T00:00:00+02:00",
+        "rop": 19.3,
+        "wob": 10.7,
+        "torque": 26.9,
+        "rpm": 92,
+        "flowRate": 1811,
+        "standpipe": 206,
+        "hookload": 107.0,
+        "depth": 3852.2
+      },
+      {
+        "timestamp": "2016-07-07T00:00:00+02:00",
+        "rop": 19.6,
+        "wob": 27.3,
+        "torque": 25.9,
+        "rpm": 97,
+        "flowRate": 1895,
+        "standpipe": 206,
+        "hookload": 273.0,
+        "depth": 3873.7
+      },
+      {
+        "timestamp": "2016-07-08T00:00:00+02:00",
+        "rop": 13.6,
+        "wob": 27.4,
+        "torque": 20.1,
+        "rpm": 106,
+        "flowRate": 2016,
+        "standpipe": 181,
+        "hookload": 274.0,
+        "depth": 3909.2
+      },
+      {
+        "timestamp": "2016-09-16T00:00:00+02:00",
+        "rop": 14.8,
+        "wob": 19.1,
+        "torque": 28.2,
+        "rpm": 62,
+        "flowRate": 1900,
+        "standpipe": 208,
+        "hookload": 191.0,
+        "depth": 3926.2
+      },
+      {
+        "timestamp": "2016-09-17T00:00:00+02:00",
+        "rop": 13.2,
+        "wob": 14.5,
+        "torque": 33.8,
+        "rpm": 115,
+        "flowRate": 1865,
+        "standpipe": 196,
+        "hookload": 145.0,
+        "depth": 3950.6
+      },
+      {
+        "timestamp": "2016-09-18T00:00:00+02:00",
+        "rop": 18.1,
+        "wob": 27.5,
+        "torque": 30.4,
+        "rpm": 90,
+        "flowRate": 1832,
+        "standpipe": 193,
+        "hookload": 275.0,
+        "depth": 4009.3
+      },
+      {
+        "timestamp": "2016-10-21T00:00:00+02:00",
+        "rop": 9.9,
+        "wob": 29.3,
+        "torque": 19.9,
+        "rpm": 68,
+        "flowRate": 1987,
+        "standpipe": 220,
+        "hookload": 293.0,
+        "depth": 4014.4
+      }
+    ],
+    "llmAnalysis": {
+      "riskScore": 1.0,
+      "summary": "Well NO 15/9-F-1 C drilling progressing normally",
+      "recommendations": [
+        "Continue current drilling parameters",
+        "Monitor gas levels"
+      ],
+      "predictions": [
+        "Expect normal drilling conditions"
+      ]
+    }
+  },
+  {
+    "id": "NO_15_9-F-4",
+    "name": "NO 15/9-F-4",
+    "location": {
+      "lat": 58.52,
+      "lng": 2.32
+    },
+    "status": "critical",
+    "alerts": [
+      {
+        "id": "alert_0",
+        "type": "STUCK_PIPE",
+        "severity": "critical",
+        "message": "Pipe stuck at 4000m MD",
+        "timestamp": "2025-08-22T15:12:44.192867",
+        "depth": 0,
+        "status": "active",
+        "details": "Work pipe, apply jarring operations",
+        "mitigation": "Work pipe, apply jarring operations"
+      },
+      {
+        "id": "alert_1",
+        "type": "LOST_CIRCULATION",
+        "severity": "major",
+        "message": "Mud losses detected at 4000m MD",
+        "timestamp": "2025-08-22T15:12:44.192874",
+        "depth": 0,
+        "status": "active",
+        "details": "LCM treatment applied, monitor returns",
+        "mitigation": "LCM treatment applied, monitor returns"
+      },
+      {
+        "id": "alert_2",
+        "type": "EQUIPMENT_FAILURE",
+        "severity": "minor",
+        "message": "Equipment malfunction: Mud pump",
+        "timestamp": "2025-08-22T15:12:44.192878",
+        "depth": 0,
+        "status": "active",
+        "details": "Maintenance crew mobilized",
+        "mitigation": "Maintenance crew mobilized"
+      }
+    ],
+    "metadata": {
+      "operator": "Equinor",
+      "rigName": "Rig-15/9-F-4",
+      "spudDate": "2007-06-09T00:00:00+02:00",
+      "currentDepth": 4025.1,
+      "plannedDepth": 4830.12,
+      "wellType": "Oil",
+      "formation": "Volve Formation"
+    },
+    "telemetry": [
+      {
+        "timestamp": "2016-10-04T00:00:00+02:00",
+        "rop": 19.4,
+        "wob": 25.9,
+        "torque": 18.5,
+        "rpm": 92,
+        "flowRate": 1836,
+        "standpipe": 214,
+        "hookload": 259.0,
+        "depth": 3838.9
+      },
+      {
+        "timestamp": "2016-10-05T00:00:00+02:00",
+        "rop": 22.1,
+        "wob": 25.0,
+        "torque": 16.9,
+        "rpm": 108,
+        "flowRate": 2131,
+        "standpipe": 220,
+        "hookload": 250.0,
+        "depth": 3861.9
+      },
+      {
+        "timestamp": "2016-10-06T00:00:00+02:00",
+        "rop": 23.8,
+        "wob": 19.3,
+        "torque": 18.0,
+        "rpm": 102,
+        "flowRate": 1815,
+        "standpipe": 196,
+        "hookload": 193.0,
+        "depth": 3877.3
+      },
+      {
+        "timestamp": "2016-10-07T00:00:00+02:00",
+        "rop": 20.9,
+        "wob": 29.4,
+        "torque": 28.9,
+        "rpm": 120,
+        "flowRate": 2020,
+        "standpipe": 204,
+        "hookload": 294.0,
+        "depth": 3880.5
+      },
+      {
+        "timestamp": "2016-10-08T00:00:00+02:00",
+        "rop": 21.3,
+        "wob": 29.6,
+        "torque": 26.8,
+        "rpm": 103,
+        "flowRate": 1975,
+        "standpipe": 195,
+        "hookload": 296.0,
+        "depth": 3901.1
+      },
+      {
+        "timestamp": "2016-10-09T00:00:00+02:00",
+        "rop": 16.2,
+        "wob": 15.0,
+        "torque": 21.3,
+        "rpm": 91,
+        "flowRate": 1840,
+        "standpipe": 189,
+        "hookload": 150.0,
+        "depth": 3934.0
+      },
+      {
+        "timestamp": "2016-10-10T00:00:00+02:00",
+        "rop": 22.6,
+        "wob": 28.5,
+        "torque": 27.5,
+        "rpm": 61,
+        "flowRate": 2176,
+        "standpipe": 190,
+        "hookload": 285.0,
+        "depth": 3979.7
+      },
+      {
+        "timestamp": "2016-10-11T00:00:00+02:00",
+        "rop": 17.3,
+        "wob": 20.6,
+        "torque": 34.6,
+        "rpm": 61,
+        "flowRate": 1967,
+        "standpipe": 183,
+        "hookload": 206.0,
+        "depth": 3990.9
+      },
+      {
+        "timestamp": "2016-10-12T00:00:00+02:00",
+        "rop": 20.1,
+        "wob": 25.6,
+        "torque": 31.1,
+        "rpm": 73,
+        "flowRate": 2102,
+        "standpipe": 211,
+        "hookload": 256.0,
+        "depth": 4020.3
+      },
+      {
+        "timestamp": "2016-10-13T00:00:00+02:00",
+        "rop": 8.9,
+        "wob": 29.9,
+        "torque": 24.3,
+        "rpm": 89,
+        "flowRate": 1980,
+        "standpipe": 211,
+        "hookload": 299.0,
+        "depth": 4025.1
+      }
+    ],
+    "llmAnalysis": {
+      "riskScore": 1.0,
+      "summary": "Well NO 15/9-F-4 drilling progressing normally",
+      "recommendations": [
+        "Continue current drilling parameters",
+        "Monitor gas levels"
+      ],
+      "predictions": [
+        "Expect normal drilling conditions"
+      ]
+    }
+  },
+  {
+    "id": "NO_15_9-F-5",
+    "name": "NO 15/9-F-5",
+    "location": {
+      "lat": 58.67,
+      "lng": 3.4699999999999998
+    },
+    "status": "normal",
+    "alerts": [],
+    "metadata": {
+      "operator": "Equinor",
+      "rigName": "Rig-15/9-F-5",
+      "spudDate": "2007-11-14T00:00:00+01:00",
+      "currentDepth": 4020.0,
+      "plannedDepth": 4824.0,
+      "wellType": "Oil",
+      "formation": "Volve Formation"
+    },
+    "telemetry": [
+      {
+        "timestamp": "2016-09-06T00:00:00+02:00",
+        "rop": 17.4,
+        "wob": 11.8,
+        "torque": 20.8,
+        "rpm": 109,
+        "flowRate": 1902,
+        "standpipe": 187,
+        "hookload": 118.0,
+        "depth": 3746.1
+      },
+      {
+        "timestamp": "2016-09-07T00:00:00+02:00",
+        "rop": 23.1,
+        "wob": 15.7,
+        "torque": 21.2,
+        "rpm": 91,
+        "flowRate": 2071,
+        "standpipe": 206,
+        "hookload": 157.0,
+        "depth": 3786.7
+      },
+      {
+        "timestamp": "2016-09-08T00:00:00+02:00",
+        "rop": 20.9,
+        "wob": 21.4,
+        "torque": 32.7,
+        "rpm": 72,
+        "flowRate": 1966,
+        "standpipe": 193,
+        "hookload": 214.0,
+        "depth": 3833.2
+      },
+      {
+        "timestamp": "2016-09-09T00:00:00+02:00",
+        "rop": 10.8,
+        "wob": 29.8,
+        "torque": 28.2,
+        "rpm": 74,
+        "flowRate": 1930,
+        "standpipe": 215,
+        "hookload": 298.0,
+        "depth": 3838.6
+      },
+      {
+        "timestamp": "2016-09-10T00:00:00+02:00",
+        "rop": 14.8,
+        "wob": 25.6,
+        "torque": 27.2,
+        "rpm": 107,
+        "flowRate": 2119,
+        "standpipe": 210,
+        "hookload": 256.0,
+        "depth": 3878.9
+      },
+      {
+        "timestamp": "2016-09-11T00:00:00+02:00",
+        "rop": 20.4,
+        "wob": 21.0,
+        "torque": 32.4,
+        "rpm": 119,
+        "flowRate": 2092,
+        "standpipe": 212,
+        "hookload": 210.0,
+        "depth": 3925.7
+      },
+      {
+        "timestamp": "2016-10-13T00:00:00+02:00",
+        "rop": 6.6,
+        "wob": 15.9,
+        "torque": 31.1,
+        "rpm": 109,
+        "flowRate": 2067,
+        "standpipe": 200,
+        "hookload": 159.0,
+        "depth": 3943.3
+      },
+      {
+        "timestamp": "2016-10-14T00:00:00+02:00",
+        "rop": 20.0,
+        "wob": 15.1,
+        "torque": 19.9,
+        "rpm": 92,
+        "flowRate": 2111,
+        "standpipe": 212,
+        "hookload": 151.0,
+        "depth": 3979.0
+      },
+      {
+        "timestamp": "2016-10-15T00:00:00+02:00",
+        "rop": 12.6,
+        "wob": 19.8,
+        "torque": 32.6,
+        "rpm": 94,
+        "flowRate": 1866,
+        "standpipe": 194,
+        "hookload": 198.0,
+        "depth": 4011.1
+      },
+      {
+        "timestamp": "2016-10-16T00:00:00+02:00",
+        "rop": 18.7,
+        "wob": 20.4,
+        "torque": 29.0,
+        "rpm": 63,
+        "flowRate": 1956,
+        "standpipe": 216,
+        "hookload": 204.0,
+        "depth": 4020.0
+      }
+    ],
+    "llmAnalysis": {
+      "riskScore": 0.2,
+      "summary": "Well NO 15/9-F-5 drilling progressing normally",
+      "recommendations": [
+        "Continue current drilling parameters",
+        "Monitor gas levels"
+      ],
+      "predictions": [
+        "Expect normal drilling conditions"
+      ]
+    }
+  },
+  {
+    "id": "NO_15_9-F-7",
+    "name": "NO 15/9-F-7",
+    "location": {
+      "lat": 58.77,
+      "lng": 3.5700000000000003
+    },
+    "status": "critical",
+    "alerts": [
+      {
+        "id": "alert_0",
+        "type": "STUCK_PIPE",
+        "severity": "critical",
+        "message": "Pipe stuck at 4000m MD",
+        "timestamp": "2025-08-22T15:12:44.192940",
+        "depth": 0,
+        "status": "active",
+        "details": "Work pipe, apply jarring operations",
+        "mitigation": "Work pipe, apply jarring operations"
+      },
+      {
+        "id": "alert_1",
+        "type": "LOST_CIRCULATION",
+        "severity": "critical",
+        "message": "Mud losses detected at 4000m MD",
+        "timestamp": "2025-08-22T15:12:44.192944",
+        "depth": 0,
+        "status": "active",
+        "details": "LCM treatment applied, monitor returns",
+        "mitigation": "LCM treatment applied, monitor returns"
+      },
+      {
+        "id": "alert_2",
+        "type": "EQUIPMENT_FAILURE",
+        "severity": "minor",
+        "message": "Equipment malfunction: Drawworks",
+        "timestamp": "2025-08-22T15:12:44.192947",
+        "depth": 0,
+        "status": "active",
+        "details": "Maintenance crew mobilized",
+        "mitigation": "Maintenance crew mobilized"
+      }
+    ],
+    "metadata": {
+      "operator": "Equinor",
+      "rigName": "Rig-15/9-F-7",
+      "spudDate": "2007-09-14T00:00:00+02:00",
+      "currentDepth": 4039.6,
+      "plannedDepth": 4847.5199999999995,
+      "wellType": "Oil",
+      "formation": "Volve Formation"
+    },
+    "telemetry": [
+      {
+        "timestamp": "2015-02-05T00:00:00+01:00",
+        "rop": 6.5,
+        "wob": 19.1,
+        "torque": 17.6,
+        "rpm": 100,
+        "flowRate": 1830,
+        "standpipe": 185,
+        "hookload": 191.0,
+        "depth": 3334.6
+      },
+      {
+        "timestamp": "2015-02-06T00:00:00+01:00",
+        "rop": 22.7,
+        "wob": 11.9,
+        "torque": 20.6,
+        "rpm": 86,
+        "flowRate": 2147,
+        "standpipe": 194,
+        "hookload": 119.0,
+        "depth": 3417.5
+      },
+      {
+        "timestamp": "2015-02-07T00:00:00+01:00",
+        "rop": 10.3,
+        "wob": 27.8,
+        "torque": 15.4,
+        "rpm": 108,
+        "flowRate": 1881,
+        "standpipe": 212,
+        "hookload": 278.0,
+        "depth": 3468.8
+      },
+      {
+        "timestamp": "2015-02-08T00:00:00+01:00",
+        "rop": 17.4,
+        "wob": 21.7,
+        "torque": 28.8,
+        "rpm": 100,
+        "flowRate": 2165,
+        "standpipe": 210,
+        "hookload": 217.0,
+        "depth": 3569.3
+      },
+      {
+        "timestamp": "2015-02-09T00:00:00+01:00",
+        "rop": 16.8,
+        "wob": 14.5,
+        "torque": 22.1,
+        "rpm": 75,
+        "flowRate": 2010,
+        "standpipe": 182,
+        "hookload": 145.0,
+        "depth": 3637.0
+      },
+      {
+        "timestamp": "2016-07-28T00:00:00+02:00",
+        "rop": 21.2,
+        "wob": 25.7,
+        "torque": 30.0,
+        "rpm": 74,
+        "flowRate": 1997,
+        "standpipe": 208,
+        "hookload": 257.0,
+        "depth": 3702.7
+      },
+      {
+        "timestamp": "2016-07-29T00:00:00+02:00",
+        "rop": 6.3,
+        "wob": 23.4,
+        "torque": 35.0,
+        "rpm": 92,
+        "flowRate": 1874,
+        "standpipe": 215,
+        "hookload": 234.0,
+        "depth": 3773.3
+      },
+      {
+        "timestamp": "2016-07-30T00:00:00+02:00",
+        "rop": 10.5,
+        "wob": 14.8,
+        "torque": 30.9,
+        "rpm": 107,
+        "flowRate": 1824,
+        "standpipe": 214,
+        "hookload": 148.0,
+        "depth": 3877.3
+      },
+      {
+        "timestamp": "2016-10-22T00:00:00+02:00",
+        "rop": 20.4,
+        "wob": 26.8,
+        "torque": 32.9,
+        "rpm": 71,
+        "flowRate": 2187,
+        "standpipe": 204,
+        "hookload": 268.0,
+        "depth": 3934.7
+      },
+      {
+        "timestamp": "2016-10-23T00:00:00+02:00",
+        "rop": 8.7,
+        "wob": 28.9,
+        "torque": 33.9,
+        "rpm": 108,
+        "flowRate": 1934,
+        "standpipe": 187,
+        "hookload": 289.0,
+        "depth": 4039.6
+      }
+    ],
+    "llmAnalysis": {
+      "riskScore": 1.0,
+      "summary": "Well NO 15/9-F-7 drilling progressing normally",
+      "recommendations": [
+        "Continue current drilling parameters",
+        "Monitor gas levels"
+      ],
+      "predictions": [
+        "Expect normal drilling conditions"
+      ]
+    }
+  },
+  {
+    "id": "NO_15_9-F-9",
+    "name": "NO 15/9-F-9",
+    "location": {
+      "lat": 58.49,
+      "lng": 2.29
+    },
+    "status": "normal",
+    "alerts": [],
+    "metadata": {
+      "operator": "Equinor",
+      "rigName": "Rig-15/9-F-9",
+      "spudDate": "2007-11-28T00:00:00+01:00",
+      "currentDepth": 4041.9,
+      "plannedDepth": 4850.28,
+      "wellType": "Oil",
+      "formation": "Volve Formation"
+    },
+    "telemetry": [
+      {
+        "timestamp": "2009-06-24T00:00:00+02:00",
+        "rop": 23.4,
+        "wob": 29.1,
+        "torque": 16.0,
+        "rpm": 99,
+        "flowRate": 2113,
+        "standpipe": 194,
+        "hookload": 291.0,
+        "depth": 3170.6
+      },
+      {
+        "timestamp": "2009-06-25T00:00:00+02:00",
+        "rop": 24.7,
+        "wob": 25.9,
+        "torque": 25.8,
+        "rpm": 91,
+        "flowRate": 1866,
+        "standpipe": 183,
+        "hookload": 259.0,
+        "depth": 3256.8
+      },
+      {
+        "timestamp": "2009-06-26T00:00:00+02:00",
+        "rop": 7.3,
+        "wob": 29.2,
+        "torque": 31.9,
+        "rpm": 119,
+        "flowRate": 1839,
+        "standpipe": 191,
+        "hookload": 292.0,
+        "depth": 3336.4
+      },
+      {
+        "timestamp": "2009-06-27T00:00:00+02:00",
+        "rop": 20.0,
+        "wob": 19.6,
+        "torque": 34.3,
+        "rpm": 94,
+        "flowRate": 1873,
+        "standpipe": 186,
+        "hookload": 196.0,
+        "depth": 3445.7
+      },
+      {
+        "timestamp": "2009-06-28T00:00:00+02:00",
+        "rop": 15.0,
+        "wob": 14.2,
+        "torque": 31.4,
+        "rpm": 119,
+        "flowRate": 1855,
+        "standpipe": 213,
+        "hookload": 142.0,
+        "depth": 3566.0
+      },
+      {
+        "timestamp": "2009-06-29T00:00:00+02:00",
+        "rop": 20.1,
+        "wob": 18.6,
+        "torque": 21.5,
+        "rpm": 71,
+        "flowRate": 1815,
+        "standpipe": 219,
+        "hookload": 186.0,
+        "depth": 3638.8
+      },
+      {
+        "timestamp": "2009-06-30T00:00:00+02:00",
+        "rop": 11.3,
+        "wob": 18.1,
+        "torque": 29.6,
+        "rpm": 84,
+        "flowRate": 2034,
+        "standpipe": 202,
+        "hookload": 181.0,
+        "depth": 3758.9
+      },
+      {
+        "timestamp": "2009-07-01T00:00:00+02:00",
+        "rop": 15.1,
+        "wob": 28.2,
+        "torque": 16.1,
+        "rpm": 97,
+        "flowRate": 1826,
+        "standpipe": 188,
+        "hookload": 282.0,
+        "depth": 3843.4
+      },
+      {
+        "timestamp": "2009-07-02T00:00:00+02:00",
+        "rop": 12.0,
+        "wob": 18.2,
+        "torque": 26.1,
+        "rpm": 108,
+        "flowRate": 2177,
+        "standpipe": 197,
+        "hookload": 182.0,
+        "depth": 3926.1
+      },
+      {
+        "timestamp": "2009-07-03T00:00:00+02:00",
+        "rop": 12.7,
+        "wob": 12.5,
+        "torque": 18.0,
+        "rpm": 109,
+        "flowRate": 2150,
+        "standpipe": 185,
+        "hookload": 125.0,
+        "depth": 4041.9
+      }
+    ],
+    "llmAnalysis": {
+      "riskScore": 0.2,
+      "summary": "Well NO 15/9-F-9 drilling progressing normally",
+      "recommendations": [
+        "Continue current drilling parameters",
+        "Monitor gas levels"
+      ],
+      "predictions": [
+        "Expect normal drilling conditions"
+      ]
+    }
+  },
+  {
+    "id": "NO_15_9-F-9_A",
+    "name": "NO 15/9-F-9 A",
+    "location": {
+      "lat": 59.1,
+      "lng": 3.9000000000000004
+    },
+    "status": "normal",
+    "alerts": [],
+    "metadata": {
+      "operator": "Equinor",
+      "rigName": "Rig-A",
+      "spudDate": "2009-07-03T00:00:00+02:00",
+      "currentDepth": 4011.3,
+      "plannedDepth": 4813.56,
+      "wellType": "Oil",
+      "formation": "Volve Formation"
+    },
+    "telemetry": [
+      {
+        "timestamp": "2015-02-01T00:00:00+01:00",
+        "rop": 21.9,
+        "wob": 20.5,
+        "torque": 24.7,
+        "rpm": 67,
+        "flowRate": 1921,
+        "standpipe": 210,
+        "hookload": 205.0,
+        "depth": 3032.1
+      },
+      {
+        "timestamp": "2015-02-02T00:00:00+01:00",
+        "rop": 8.1,
+        "wob": 26.0,
+        "torque": 20.2,
+        "rpm": 62,
+        "flowRate": 1943,
+        "standpipe": 187,
+        "hookload": 260.0,
+        "depth": 3153.2
+      },
+      {
+        "timestamp": "2015-02-03T00:00:00+01:00",
+        "rop": 18.9,
+        "wob": 13.1,
+        "torque": 16.2,
+        "rpm": 91,
+        "flowRate": 1880,
+        "standpipe": 215,
+        "hookload": 131.0,
+        "depth": 3232.3
+      },
+      {
+        "timestamp": "2015-02-04T00:00:00+01:00",
+        "rop": 18.5,
+        "wob": 19.1,
+        "torque": 22.8,
+        "rpm": 102,
+        "flowRate": 2167,
+        "standpipe": 184,
+        "hookload": 191.0,
+        "depth": 3364.5
+      },
+      {
+        "timestamp": "2016-09-28T00:00:00+02:00",
+        "rop": 13.1,
+        "wob": 13.1,
+        "torque": 27.8,
+        "rpm": 98,
+        "flowRate": 1808,
+        "standpipe": 210,
+        "hookload": 131.0,
+        "depth": 3456.6
+      },
+      {
+        "timestamp": "2016-09-29T00:00:00+02:00",
+        "rop": 12.4,
+        "wob": 17.1,
+        "torque": 15.0,
+        "rpm": 61,
+        "flowRate": 2118,
+        "standpipe": 185,
+        "hookload": 171.0,
+        "depth": 3581.1
+      },
+      {
+        "timestamp": "2016-09-30T00:00:00+02:00",
+        "rop": 16.2,
+        "wob": 20.0,
+        "torque": 33.5,
+        "rpm": 111,
+        "flowRate": 1855,
+        "standpipe": 189,
+        "hookload": 200.0,
+        "depth": 3677.1
+      },
+      {
+        "timestamp": "2016-10-16T00:00:00+02:00",
+        "rop": 7.3,
+        "wob": 27.3,
+        "torque": 24.8,
+        "rpm": 83,
+        "flowRate": 1952,
+        "standpipe": 216,
+        "hookload": 273.0,
+        "depth": 3804.5
+      },
+      {
+        "timestamp": "2016-10-17T00:00:00+02:00",
+        "rop": 9.3,
+        "wob": 13.7,
+        "torque": 33.8,
+        "rpm": 74,
+        "flowRate": 2053,
+        "standpipe": 188,
+        "hookload": 137.0,
+        "depth": 3913.2
+      },
+      {
+        "timestamp": "2016-10-23T00:00:00+02:00",
+        "rop": 16.3,
+        "wob": 13.3,
+        "torque": 26.6,
+        "rpm": 83,
+        "flowRate": 2019,
+        "standpipe": 195,
+        "hookload": 133.0,
+        "depth": 4011.3
+      }
+    ],
+    "llmAnalysis": {
+      "riskScore": 0.2,
+      "summary": "Well NO 15/9-F-9 A drilling progressing normally",
+      "recommendations": [
+        "Continue current drilling parameters",
+        "Monitor gas levels"
+      ],
+      "predictions": [
+        "Expect normal drilling conditions"
+      ]
+    }
+  }
+]
